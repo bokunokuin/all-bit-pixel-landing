@@ -1,0 +1,20 @@
+{
+  "components": {
+    "JoinForm": {
+      "type": "Controlled React Component",
+      "fields": ["name", "email", "company", "role", "painPoints"],
+      "validation": "required on text fields",
+      "api_endpoint": "http://localhost:3000/api/join"
+    },
+    "ServiceCard": {
+      "layout": "Flexbox column",
+      "hover_effect": "translateY(-4px) + border-color-change",
+      "tokens": ["--surface", "--border", "--accent"]
+    },
+    "DecorativeSquare": {
+      "position": "absolute",
+      "z_index": 0,
+      "interactive": false
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "All-Bit | 開幕公告與客戶報名",
+  "entry": "all-bit-landing.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "pdf",
+    "zip"
+  ],
+  "createdAt": "2026-05-18T03:05:25.695Z",
+  "updatedAt": "2026-05-18T03:05:25.743Z",
+  "sourceSkillId": "blog-post",
+  "designSystemId": "default",
+  "metadata": {
+    "identifier": "all-bit-landing",
+    "artifactType": "text/html",
+    "inferred": false
+  }
+}

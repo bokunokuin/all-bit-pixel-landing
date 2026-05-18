@@ -1,0 +1,20 @@
+{
+  "colors": {
+    "bg": "oklch(99% 0.002 240)",
+    "surface": "oklch(100% 0 0)",
+    "fg": "oklch(18% 0.012 250)",
+    "accent": "oklch(58% 0.18 255)",
+    "border": "oklch(18% 0.012 250)",
+    "muted": "oklch(54% 0.012 250)"
+  },
+  "typography": {
+    "display": "-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif",
+    "body": "-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif",
+    "mono": "'JetBrains Mono', 'IBM Plex Mono', monospace"
+  },
+  "spacing": {
+    "section_padding": "100px 0",
+    "hero_padding": "160px 0",
+    "container_max_width": "1100px"
+  }
+}

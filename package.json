@@ -1,0 +1,15 @@
+{
+  "name": "all-bit-handoff-project",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "All-Bit Landing Page Handoff with Backend API",
+  "scripts": {
+    "dev": "node backend.js",
+    "start": "node backend.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0"
+  }
+}
